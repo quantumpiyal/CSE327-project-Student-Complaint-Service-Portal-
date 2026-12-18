@@ -1,0 +1,17 @@
+# Python virtual environment & cache
+ai_service/venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# User uploads (keep empty folder via .gitkeep)
+uploads/*
+!uploads/.gitkeep
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Local secrets
+.env
